@@ -1,7 +1,7 @@
-CC ?= cc
-CFLAGS ?= -std=c11 -Wall -Wextra
-TARGET := semu
-SRC := semu.c
+CC ?= g++
+CFLAGS ?= -std=c++11 -Wall -Wextra
+TARGET := minirv
+SRC := minirv.cpp
 
 .PHONY: all run clean
 

@@ -1,2 +1,2 @@
-# minirvEMU
+# minirv
 mini risc-v emulator
